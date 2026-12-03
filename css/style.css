@@ -1,0 +1,231 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f1e8;
+    color: #292d25;
+}
+
+.site-header {
+    background-color: #dce5d8;
+    min-height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 10px 25px;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #304b39;
+}
+
+.resimlilogo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-kitap {
+    width: 50px;
+    height: 55px;
+    border: 3px solid #304b39;
+    border-radius: 8px 3px 3px 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #33503c;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #304b39;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #a65f3d;
+}
+
+.site-main {
+    
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+.site-section {
+    background-color: #fffdf8;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+.giris {
+    background-color: #e8e2d3;
+    text-align: center;
+    padding: 45px 25px;
+}
+
+.giris h1 {
+    color: #304b39;
+    font-size: 34px;
+}
+
+.giris p {
+    max-width: 650px;
+    margin: 15px auto;
+    line-height: 1.7;
+}
+
+.buton {
+    display: inline-block;
+    background-color: #304b39;
+    color: white;
+    text-decoration: none;
+    padding: 12px 18px;
+    margin-top: 12px;
+    border-radius: 4px;
+}
+
+.kitaplar {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.kitap {
+    background-color: #f0eee5;
+    padding: 18px;
+    flex: 1 1 220px;
+    border-radius: 6px;
+}
+
+.kitap h3, .kategori h2, .inceleme h2 {
+    color: #304b39;
+}
+
+.kitap a {
+    color: #a65f3d;
+    font-weight: bold;
+}
+
+.kategori {
+    padding: 15px 5px;
+    border-bottom: 1px solid #ddd8cb;
+}
+
+.kategori:last-child {
+    border-bottom: none;
+}
+
+.inceleme {
+    line-height: 1.7;
+    scroll-margin-top: 20px;
+}
+
+.inceleme h3 {
+    color: #a65f3d;
+    margin-bottom: 5px;
+}
+
+.iletisim form {
+    max-width: 600px;
+}
+
+.iletisim input, .iletisim textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #c9c9bd;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+.iletisim button {
+    margin-top: 15px;
+    padding: 11px 22px;
+    background-color: #304b39;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.site-footer {
+    background-color: #304b39;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.site-footer h2 {
+    margin-bottom: 5px;
+}
+
+.site-footer h3 {
+    font-weight: normal;
+}
+
+.site-footer p {
+    font-size: 13px;
+    color: #dce5d8;
+}
+
+@media (max-width: 700px) {
+    .site-header {
+        flex-direction: column;
+        padding: 18px 12px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    nav {
+        gap: 12px 18px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .site-main {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .site-section {
+        padding: 18px;
+    }
+
+    .giris h1 {
+        font-size: 27px;
+    }
+
+    .kitaplar {
+        flex-direction: column;
+    }
+}
+
+@media (min-width: 701px) and (max-width: 1000px) {
+    .site-main {
+        width: 90%;
+    }
+
+    .site-header {
+        justify-content: space-between;
+    }
+
+    nav {
+        gap: 14px;
+    }
+}
